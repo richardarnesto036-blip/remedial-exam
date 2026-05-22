@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Richard Arnesto — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <nav id="side-nav">
+    <div class="nav-logo"></div>
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <header id="hero">
+      <div class="hero-inner">
+        <span class="hero-label">Hello, pretty thing! ✨</span>
+        <h1>RICHARD ARNESTO</h1>
+        <p class="title">Digital Dreamer ✦</p>
+        <a href="#contact" class="cta-btn">Let's Chat 💕</a>
+      </div>
+      <div class="hero-bg-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+      </div>
+    </header>
+
+    <section id="about">
+      <div class="section-inner">
+        <h2>About Me</h2>
+        <div class="about-content">
+          <div class="about-text">
+           <p>I'm just a soft-hearted dreamer who loves crafting pretty pixels & digital vibes. 💖 I specialize in making UI designs that feel like a warm hug—intuitive, responsive, and easy on the eyes.</p>
+           <p>I adore working in teams where we listen to how people feel and brainstorm over sparkly ideas. Turning messy sketches into neat, cute layouts is literally my favorite thing ever! ✨</p>
+           <p>When I'm not studying, I'm usually scrolling for aesthetic inspiration, playing with app ideas, or practicing my magic (a.k.a. coding/designing) to get better every day. I really love creating clickable mockups and organizing design systems so everything looks perfectly matching!</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="section-inner">
+        <h2>Experience</h2>
+
+        <div class="job-entry">
+          <div class="job-header">
+            <div>
+              <h3 class="job-title">Sophomore UI Designer 🫧</h3>
+              <p class="company">University Projects & Personal Portfolio</p>
+            </div>
+            <span class="dates">2025 — Present</span>
+          </div>
+          <ul class="responsibilities">
+            <li>I designed super cute app and website layouts for school projects that look perfect on both phones and computer screens (responsive designs are my love language!).</li>
+            <li>I created reusable buttons, colors, and menus so the whole project looks perfectly matching and cohesive.</li>
+            <li>I teamed up with my friends on group projects, focusing on the pretty screens, planning user flows, and sharing sweet ideas together.</li>
+          </ul>
+        </div>
+
+        <div class="job-entry">
+          <div class="job-header">
+            <div>
+              <h3 class="job-title">Freelance Design Kitten 🐱</h3>
+              <p class="company">Personal & Academic Projects</p>
+            </div>
+            <span class="dates">2024 — 2026</span>
+          </div>
+          <ul class="responsibilities">
+            <li>I designed a bunch of mini app screens and website concepts just for fun to practice how real digital products look and feel!</li>
+            <li>I played around with realistic data and text (lipsum is so last year) in my designs so they look like real, working apps.</li>
+            <li>I used Figma to save my work, share my layouts with friends, and collect feedback so I could make the screens look even cuter.</li>    
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="section-inner">
+        <h2>Education</h2>
+        <div class="edu-card">
+          <div class="edu-icon">🎀</div>
+          <div class="edu-info">
+            <h3>Bachelor of Science in Information Technology</h3>
+            <p class="institution">University of Eastern Philippines</p>
+            <p class="grad-year">Graduating: 2028 ✨</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="section-inner">
+        <h2>Skills</h2>
+        <ul class="skills-list">
+          <li>HTML/CSS Magic ✨</li>
+          <li>JavaScript Vibes ☕</li>
+          <li>Design Systems 🗂️</li>
+          <li>Figma & Prototyping 🎨</li>
+          <li>Git & GitHub 🧶</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section-inner">
+        <h2>Contact</h2>
+        <p class="contact-intro">Have a cute app idea you want to design, or just want to say hi? Fill out the form below and I'll text you back in less than a day! 💌</p>
+        <form action="#" method="post" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+63 912 345 6789" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Project Crush 💗" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Tell me about your dreamy project..." required></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message ✉️</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <p class="copyright">Made with 💕 by Richard Arnesto</p>
+      <nav class="footer-nav">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+</body>
+</html>
